@@ -1,0 +1,32 @@
+Labtronyx Instrument Control & Automation Project
+=================================================
+
+The Labtronyx project started as a senior project to make interfacing with lab instruments easier. Now it is an open-source project, but only time will tell what the future has in store...
+
+This wiki will house a portion of the documentation and feature roadmaps.
+
+Project Status
+--------------
+
+I recently decided to split the graphical portions of the project (GUI and scripts) away from the instrument control code, and so there are now two projects on Github:
+
+https://github.com/protonyx/labtronyx
+https://github.com/protonyx/labtronyx-gui
+
+This will give more flexibility for those who want to write command-line scripts without the burden of the GUI. Because of this, the master branch is no longer considered stable (!). It will probably give nasty errors until I finish what I started. However, the latest development version should be enough to get started: https://github.com/protonyx/labtronyx/archive/150212.zip
+
+Documentation on the use of the library will be located here:
+
+http://labtronyx.readthedocs.org/en/latest/
+
+Pre-release distributions of version 1.0 are expected around 8/31/15.
+
+Issues
+------
+
+If you have any problems with the library or find bugs, the best way to report them is by opening an issue on the Github webpage. This will ensure that issues are properly tracked and not getting lost in my email inbox.
+
+Contributors
+------------
+
+If you would like to contribute to the Labtronyx project, feel free to fork the project and issue pull requests for bug fixes and new features. As the documentation improves, I will identify areas that may be of interest to potential contributors.
